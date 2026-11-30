@@ -140,6 +140,6 @@ this is healthy adult mouse tissue, so the results show that vulnerable neurons 
 
 **Borrowed or adapted code:** the data URL and column names come from the [Allen Brain Cell Atlas data access documentation](https://alleninstitute.github.io/abc_atlas_access/intro.html). No code was copied from the Allen tutorials.
 
-**AI assistance:** Claude (Anthropic) helped scope the project, solve errors for `prepare_data.py`, draft some measurement & analysis Python code (permutation, neighborhood analysis, composition aesthetic).
+**AI assistance:** Claude (Anthropic) helped scope the project, solve errors for `prepare_data.py`, draft some measurement & analysis Python code (permutation, neighborhood analysis, composition aesthetic), and final accuracy checks.
 
 **Data:** Allen Institute for Brain Science, Allen Brain Cell Atlas (CC BY-NC 4.0).
